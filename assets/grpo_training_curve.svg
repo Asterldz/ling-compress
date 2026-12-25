@@ -1,0 +1,267 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="690" viewBox="0 0 780 690">
+<defs>
+  <linearGradient id="bgGrad" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#ffffff"/>
+    <stop offset="100%" stop-color="#f8fafc"/>
+  </linearGradient>
+</defs>
+<rect width="780" height="690" rx="12" fill="url(#bgGrad)" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="28" y="36" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18.5" font-weight="700" fill="#0f172a">Stage 2 — Recall-RLVR GRPO Training Dynamics</text>
+<text x="28" y="56" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" fill="#475569">A100-40GB Dual-Adapter (default + frozen ref) | G=4, grad_accum=2 (520 rollouts), kl_beta=0.04 | 32/65 active steps</text>
+<rect x="28.0" y="78.0" width="724.0" height="301.0" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="84.0" y="99.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#1e293b">Reward &amp; All-Hop Recall Trajectory (15-Step Rolling Mean)</text>
+<line x1="84.0" y1="335.0" x2="730.0" y2="335.0" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3,3"/>
+<text x="76.0" y="339.0" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#64748b">0.00</text>
+<line x1="84.0" y1="282.9" x2="730.0" y2="282.9" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3,3"/>
+<text x="76.0" y="286.9" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#64748b">0.25</text>
+<line x1="84.0" y1="230.8" x2="730.0" y2="230.8" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3,3"/>
+<text x="76.0" y="234.8" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#64748b">0.50</text>
+<line x1="84.0" y1="178.8" x2="730.0" y2="178.8" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3,3"/>
+<text x="76.0" y="182.8" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#64748b">0.75</text>
+<line x1="84.0" y1="126.7" x2="730.0" y2="126.7" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3,3"/>
+<text x="76.0" y="130.7" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#64748b">1.00</text>
+<line x1="84.0" y1="110.0" x2="84.0" y2="335.0" stroke="#f1f5f9" stroke-width="1"/>
+<text x="84.0" y="351.0" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#64748b">0</text>
+<line x1="180.4" y1="110.0" x2="180.4" y2="335.0" stroke="#f1f5f9" stroke-width="1"/>
+<text x="180.4" y="351.0" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#64748b">10</text>
+<line x1="276.8" y1="110.0" x2="276.8" y2="335.0" stroke="#f1f5f9" stroke-width="1"/>
+<text x="276.8" y="351.0" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#64748b">20</text>
+<line x1="373.3" y1="110.0" x2="373.3" y2="335.0" stroke="#f1f5f9" stroke-width="1"/>
+<text x="373.3" y="351.0" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#64748b">30</text>
+<line x1="469.7" y1="110.0" x2="469.7" y2="335.0" stroke="#f1f5f9" stroke-width="1"/>
+<text x="469.7" y="351.0" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#64748b">40</text>
+<line x1="566.1" y1="110.0" x2="566.1" y2="335.0" stroke="#f1f5f9" stroke-width="1"/>
+<text x="566.1" y="351.0" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#64748b">50</text>
+<line x1="662.5" y1="110.0" x2="662.5" y2="335.0" stroke="#f1f5f9" stroke-width="1"/>
+<text x="662.5" y="351.0" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#64748b">60</text>
+<line x1="710.7" y1="110.0" x2="710.7" y2="335.0" stroke="#f1f5f9" stroke-width="1"/>
+<text x="710.7" y="351.0" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#64748b">65</text>
+<line x1="84.0" y1="335.0" x2="730.0" y2="335.0" stroke="#94a3b8" stroke-width="1.2"/>
+<line x1="84.0" y1="110.0" x2="84.0" y2="335.0" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="407.0" y="370.0" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#475569">GRPO Optimizer Step (8 Rollouts / Step)</text>
+<text x="42.0" y="222.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#475569" transform="rotate(-90 42.0 222.5)">Reward Score</text>
+<circle cx="93.6" cy="126.7" r="2.7" fill="#10b981" opacity="0.30"/>
+<circle cx="93.6" cy="220.4" r="2.4" fill="#2563eb" opacity="0.28"/>
+<circle cx="103.3" cy="126.7" r="2.7" fill="#10b981" opacity="0.30"/>
+<circle cx="103.3" cy="220.4" r="2.4" fill="#2563eb" opacity="0.28"/>
+<circle cx="112.9" cy="126.7" r="2.7" fill="#10b981" opacity="0.30"/>
+<circle cx="112.9" cy="220.4" r="2.4" fill="#2563eb" opacity="0.28"/>
+<circle cx="122.6" cy="126.7" r="2.7" fill="#10b981" opacity="0.30"/>
+<circle cx="122.6" cy="220.4" r="2.4" fill="#2563eb" opacity="0.28"/>
+<circle cx="132.2" cy="165.2" r="2.7" fill="#10b981" opacity="0.30"/>
+<circle cx="132.2" cy="259.0" r="2.4" fill="#2563eb" opacity="0.28"/>
+<circle cx="141.9" cy="128.6" r="2.7" fill="#10b981" opacity="0.30"/>
+<circle cx="141.9" cy="220.4" r="2.4" fill="#2563eb" opacity="0.28"/>
+<circle cx="151.5" cy="184.0" r="2.7" fill="#10b981" opacity="0.30"/>
+<circle cx="151.5" cy="262.1" r="2.4" fill="#2563eb" opacity="0.28"/>
+<circle cx="161.1" cy="180.5" r="2.7" fill="#10b981" opacity="0.30"/>
+<circle cx="161.1" cy="262.1" r="2.4" fill="#2563eb" opacity="0.28"/>
+<circle cx="170.8" cy="169.6" r="2.7" fill="#10b981" opacity="0.30"/>
+<circle cx="170.8" cy="251.7" r="2.4" fill="#2563eb" opacity="0.28"/>
+<circle cx="180.4" cy="169.6" r="2.7" fill="#10b981" opacity="0.30"/>
+<circle cx="180.4" cy="251.7" r="2.4" fill="#2563eb" opacity="0.28"/>
+<circle cx="190.1" cy="197.7" r="2.7" fill="#10b981" opacity="0.30"/>
+<circle cx="190.1" cy="262.1" r="2.4" fill="#2563eb" opacity="0.28"/>
+<circle cx="199.7" cy="126.7" r="2.7" fill="#10b981" opacity="0.30"/>
+<circle cx="199.7" cy="220.4" r="2.4" fill="#2563eb" opacity="0.28"/>
+<circle cx="209.3" cy="141.0" r="2.7" fill="#10b981" opacity="0.30"/>
+<circle cx="209.3" cy="230.8" r="2.4" fill="#2563eb" opacity="0.28"/>
+<circle cx="219.0" cy="184.0" r="2.7" fill="#10b981" opacity="0.30"/>
+<circle cx="219.0" cy="262.1" r="2.4" fill="#2563eb" opacity="0.28"/>
+<circle cx="228.6" cy="126.7" r="2.7" fill="#10b981" opacity="0.30"/>
+<circle cx="228.6" cy="220.4" r="2.4" fill="#2563eb" opacity="0.28"/>
+<circle cx="238.3" cy="139.0" r="2.7" fill="#10b981" opacity="0.30"/>
+<circle cx="238.3" cy="228.9" r="2.4" fill="#2563eb" opacity="0.28"/>
+<circle cx="247.9" cy="180.0" r="2.7" fill="#10b981" opacity="0.30"/>
+<circle cx="247.9" cy="249.1" r="2.4" fill="#2563eb" opacity="0.28"/>
+<circle cx="257.6" cy="188.0" r="2.7" fill="#10b981" opacity="0.30"/>
+<circle cx="257.6" cy="262.1" r="2.4" fill="#2563eb" opacity="0.28"/>
+<circle cx="267.2" cy="126.7" r="2.7" fill="#10b981" opacity="0.30"/>
+<circle cx="267.2" cy="220.4" r="2.4" fill="#2563eb" opacity="0.28"/>
+<circle cx="276.8" cy="215.2" r="2.7" fill="#10b981" opacity="0.30"/>
+<circle cx="276.8" cy="277.7" r="2.4" fill="#2563eb" opacity="0.28"/>
+<circle cx="286.5" cy="176.1" r="2.7" fill="#10b981" opacity="0.30"/>
+<circle cx="286.5" cy="262.1" r="2.4" fill="#2563eb" opacity="0.28"/>
+<circle cx="296.1" cy="243.2" r="2.7" fill="#10b981" opacity="0.30"/>
+<circle cx="296.1" cy="303.1" r="2.4" fill="#2563eb" opacity="0.28"/>
+<circle cx="305.8" cy="169.6" r="2.7" fill="#10b981" opacity="0.30"/>
+<circle cx="305.8" cy="251.7" r="2.4" fill="#2563eb" opacity="0.28"/>
+<circle cx="315.4" cy="126.7" r="2.7" fill="#10b981" opacity="0.30"/>
+<circle cx="315.4" cy="220.4" r="2.4" fill="#2563eb" opacity="0.28"/>
+<circle cx="325.0" cy="141.0" r="2.7" fill="#10b981" opacity="0.30"/>
+<circle cx="325.0" cy="230.8" r="2.4" fill="#2563eb" opacity="0.28"/>
+<circle cx="334.7" cy="126.7" r="2.7" fill="#10b981" opacity="0.30"/>
+<circle cx="334.7" cy="220.4" r="2.4" fill="#2563eb" opacity="0.28"/>
+<circle cx="344.3" cy="136.2" r="2.7" fill="#10b981" opacity="0.30"/>
+<circle cx="344.3" cy="220.4" r="2.4" fill="#2563eb" opacity="0.28"/>
+<circle cx="354.0" cy="173.5" r="2.7" fill="#10b981" opacity="0.30"/>
+<circle cx="354.0" cy="255.6" r="2.4" fill="#2563eb" opacity="0.28"/>
+<circle cx="363.6" cy="161.9" r="2.7" fill="#10b981" opacity="0.30"/>
+<circle cx="363.6" cy="254.3" r="2.4" fill="#2563eb" opacity="0.28"/>
+<circle cx="373.3" cy="155.3" r="2.7" fill="#10b981" opacity="0.30"/>
+<circle cx="373.3" cy="241.2" r="2.4" fill="#2563eb" opacity="0.28"/>
+<circle cx="382.9" cy="172.2" r="2.7" fill="#10b981" opacity="0.30"/>
+<circle cx="382.9" cy="229.5" r="2.4" fill="#2563eb" opacity="0.28"/>
+<circle cx="392.5" cy="181.2" r="2.7" fill="#10b981" opacity="0.30"/>
+<circle cx="392.5" cy="262.1" r="2.4" fill="#2563eb" opacity="0.28"/>
+<circle cx="402.2" cy="160.5" r="2.7" fill="#10b981" opacity="0.30"/>
+<circle cx="402.2" cy="254.3" r="2.4" fill="#2563eb" opacity="0.28"/>
+<circle cx="411.8" cy="213.6" r="2.7" fill="#10b981" opacity="0.30"/>
+<circle cx="411.8" cy="267.3" r="2.4" fill="#2563eb" opacity="0.28"/>
+<circle cx="421.5" cy="213.8" r="2.7" fill="#10b981" opacity="0.30"/>
+<circle cx="421.5" cy="301.1" r="2.4" fill="#2563eb" opacity="0.28"/>
+<circle cx="431.1" cy="168.0" r="2.7" fill="#10b981" opacity="0.30"/>
+<circle cx="431.1" cy="259.5" r="2.4" fill="#2563eb" opacity="0.28"/>
+<circle cx="440.7" cy="315.5" r="2.7" fill="#10b981" opacity="0.30"/>
+<circle cx="440.7" cy="335.0" r="2.4" fill="#2563eb" opacity="0.28"/>
+<circle cx="450.4" cy="230.8" r="2.7" fill="#10b981" opacity="0.30"/>
+<circle cx="450.4" cy="277.7" r="2.4" fill="#2563eb" opacity="0.28"/>
+<circle cx="460.0" cy="160.5" r="2.7" fill="#10b981" opacity="0.30"/>
+<circle cx="460.0" cy="254.3" r="2.4" fill="#2563eb" opacity="0.28"/>
+<circle cx="469.7" cy="126.7" r="2.7" fill="#10b981" opacity="0.30"/>
+<circle cx="469.7" cy="220.4" r="2.4" fill="#2563eb" opacity="0.28"/>
+<circle cx="479.3" cy="171.1" r="2.7" fill="#10b981" opacity="0.30"/>
+<circle cx="479.3" cy="262.1" r="2.4" fill="#2563eb" opacity="0.28"/>
+<circle cx="489.0" cy="186.2" r="2.7" fill="#10b981" opacity="0.30"/>
+<circle cx="489.0" cy="241.2" r="2.4" fill="#2563eb" opacity="0.28"/>
+<circle cx="498.6" cy="127.1" r="2.7" fill="#10b981" opacity="0.30"/>
+<circle cx="498.6" cy="220.4" r="2.4" fill="#2563eb" opacity="0.28"/>
+<circle cx="508.2" cy="129.6" r="2.7" fill="#10b981" opacity="0.30"/>
+<circle cx="508.2" cy="220.4" r="2.4" fill="#2563eb" opacity="0.28"/>
+<circle cx="517.9" cy="126.7" r="2.7" fill="#10b981" opacity="0.30"/>
+<circle cx="517.9" cy="220.4" r="2.4" fill="#2563eb" opacity="0.28"/>
+<circle cx="527.5" cy="163.1" r="2.7" fill="#10b981" opacity="0.30"/>
+<circle cx="527.5" cy="220.4" r="2.4" fill="#2563eb" opacity="0.28"/>
+<circle cx="537.2" cy="130.8" r="2.7" fill="#10b981" opacity="0.30"/>
+<circle cx="537.2" cy="220.4" r="2.4" fill="#2563eb" opacity="0.28"/>
+<circle cx="546.8" cy="126.7" r="2.7" fill="#10b981" opacity="0.30"/>
+<circle cx="546.8" cy="220.4" r="2.4" fill="#2563eb" opacity="0.28"/>
+<circle cx="556.4" cy="126.7" r="2.7" fill="#10b981" opacity="0.30"/>
+<circle cx="556.4" cy="220.4" r="2.4" fill="#2563eb" opacity="0.28"/>
+<circle cx="566.1" cy="177.5" r="2.7" fill="#10b981" opacity="0.30"/>
+<circle cx="566.1" cy="259.5" r="2.4" fill="#2563eb" opacity="0.28"/>
+<circle cx="575.7" cy="170.3" r="2.7" fill="#10b981" opacity="0.30"/>
+<circle cx="575.7" cy="260.1" r="2.4" fill="#2563eb" opacity="0.28"/>
+<circle cx="585.4" cy="127.6" r="2.7" fill="#10b981" opacity="0.30"/>
+<circle cx="585.4" cy="220.4" r="2.4" fill="#2563eb" opacity="0.28"/>
+<circle cx="595.0" cy="126.7" r="2.7" fill="#10b981" opacity="0.30"/>
+<circle cx="595.0" cy="220.4" r="2.4" fill="#2563eb" opacity="0.28"/>
+<circle cx="604.7" cy="215.2" r="2.7" fill="#10b981" opacity="0.30"/>
+<circle cx="604.7" cy="277.7" r="2.4" fill="#2563eb" opacity="0.28"/>
+<circle cx="614.3" cy="138.2" r="2.7" fill="#10b981" opacity="0.30"/>
+<circle cx="614.3" cy="230.8" r="2.4" fill="#2563eb" opacity="0.28"/>
+<circle cx="623.9" cy="126.7" r="2.7" fill="#10b981" opacity="0.30"/>
+<circle cx="623.9" cy="220.4" r="2.4" fill="#2563eb" opacity="0.28"/>
+<circle cx="633.6" cy="137.8" r="2.7" fill="#10b981" opacity="0.30"/>
+<circle cx="633.6" cy="230.8" r="2.4" fill="#2563eb" opacity="0.28"/>
+<circle cx="643.2" cy="155.3" r="2.7" fill="#10b981" opacity="0.30"/>
+<circle cx="643.2" cy="241.2" r="2.4" fill="#2563eb" opacity="0.28"/>
+<circle cx="652.9" cy="154.0" r="2.7" fill="#10b981" opacity="0.30"/>
+<circle cx="652.9" cy="247.8" r="2.4" fill="#2563eb" opacity="0.28"/>
+<circle cx="662.5" cy="126.7" r="2.7" fill="#10b981" opacity="0.30"/>
+<circle cx="662.5" cy="220.4" r="2.4" fill="#2563eb" opacity="0.28"/>
+<circle cx="672.1" cy="127.2" r="2.7" fill="#10b981" opacity="0.30"/>
+<circle cx="672.1" cy="220.4" r="2.4" fill="#2563eb" opacity="0.28"/>
+<circle cx="681.8" cy="144.9" r="2.7" fill="#10b981" opacity="0.30"/>
+<circle cx="681.8" cy="238.6" r="2.4" fill="#2563eb" opacity="0.28"/>
+<circle cx="691.4" cy="126.7" r="2.7" fill="#10b981" opacity="0.30"/>
+<circle cx="691.4" cy="220.4" r="2.4" fill="#2563eb" opacity="0.28"/>
+<circle cx="701.1" cy="141.0" r="2.7" fill="#10b981" opacity="0.30"/>
+<circle cx="701.1" cy="230.8" r="2.4" fill="#2563eb" opacity="0.28"/>
+<circle cx="710.7" cy="126.7" r="2.7" fill="#10b981" opacity="0.30"/>
+<circle cx="710.7" cy="220.4" r="2.4" fill="#2563eb" opacity="0.28"/>
+<polyline fill="none" stroke="#059669" stroke-width="3.0" points="93.6,126.7 103.3,126.7 112.9,126.7 122.6,126.7 132.2,134.4 141.9,133.4 151.5,140.6 161.1,145.6 170.8,148.3 180.4,150.4 190.1,154.7 199.7,152.4 209.3,151.5 219.0,153.8 228.6,152.0 238.3,152.8 247.9,156.4 257.6,160.5 267.2,160.5 276.8,163.8 286.5,167.0 296.1,170.9 305.8,170.2 315.4,167.4 325.0,165.4 334.7,160.7 344.3,161.3 354.0,163.5 363.6,162.0 373.3,164.0 382.9,166.2 392.5,166.2 402.2,164.4 411.8,170.2 421.5,170.1 431.1,169.6 440.7,174.4 450.4,178.5 460.0,180.7 469.7,179.8 479.3,182.7 489.0,186.1 498.6,183.0 508.2,180.8 517.9,178.9 527.5,178.3 537.2,174.9 546.8,172.7 556.4,166.9 566.1,164.5 575.7,164.6 585.4,152.1 595.0,145.1 604.7,148.8 614.3,149.6 623.9,146.6 633.6,143.4 643.2,145.2 652.9,146.9 662.5,146.9 672.1,144.5 681.8,145.4 691.4,145.4 701.1,146.4 710.7,143.0"/>
+<polyline fill="none" stroke="#2563eb" stroke-width="2.6" points="93.6,220.4 103.3,220.4 112.9,220.4 122.6,220.4 132.2,228.1 141.9,226.8 151.5,231.9 161.1,235.7 170.8,237.4 180.4,238.9 190.1,241.0 199.7,239.3 209.3,238.6 219.0,240.3 228.6,239.0 238.3,239.5 247.9,241.4 257.6,244.2 267.2,244.2 276.8,245.5 286.5,248.2 296.1,251.0 305.8,250.3 315.4,248.2 325.0,246.8 334.7,244.0 344.3,244.0 354.0,245.7 363.6,245.2 373.3,246.5 382.9,246.6 392.5,247.5 402.2,246.9 411.8,250.1 421.5,251.6 431.1,251.4 440.7,253.6 450.4,255.3 460.0,257.6 469.7,256.9 479.3,259.7 489.0,261.0 498.6,258.7 508.2,256.4 517.9,255.1 527.5,254.4 537.2,251.7 546.8,249.4 556.4,246.3 566.1,243.5 575.7,243.6 585.4,235.9 595.0,232.1 604.7,233.7 614.3,234.3 623.9,231.6 633.6,230.9 643.2,232.3 652.9,234.1 662.5,234.1 672.1,234.1 681.8,235.3 691.4,235.3 701.1,236.0 710.7,233.4"/>
+<line x1="84.0" y1="220.4" x2="730.0" y2="220.4" stroke="#60a5fa" stroke-width="1.2" stroke-dasharray="4,4"/>
+<text x="724.0" y="215.4" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" fill="#2563eb">Max Recall Component = 0.55</text>
+<rect x="520.7" y="167.8" width="190.0" height="19" rx="5" fill="#ecfdf5" fill-opacity="0.94" stroke="#a7f3d0" stroke-width="1"/>
+<text x="615.7" y="180.8" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#047857">Reward: 0.878 → 0.922 (+0.043)</text>
+<rect x="525.7" y="263.7" width="185.0" height="19" rx="5" fill="#eff6ff" fill-opacity="0.94" stroke="#bfdbfe" stroke-width="1"/>
+<text x="618.2" y="276.7" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#1d4ed8">Recall: 0.461 → 0.488 (+0.027)</text>
+<rect x="96" y="280" width="275" height="46" rx="6" fill="#f8fafc" stroke="#e2e8f0"/>
+<line x1="106" y1="296" x2="128" y2="296" stroke="#059669" stroke-width="3"/>
+<text x="136" y="300" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#334155">15-Step Rolling Mean Reward (max 1.00)</text>
+<line x1="106" y1="314" x2="128" y2="314" stroke="#2563eb" stroke-width="2.6"/>
+<text x="136" y="318" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#334155">15-Step Rolling Recall Term (max 0.55)</text>
+<rect x="28.0" y="383.0" width="724.0" height="301.0" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="84.0" y="404.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#1e293b">Schulman KL Anchor Stability (vs Frozen SFT Ref) &amp; Active RL Gradients</text>
+<line x1="84.0" y1="640.0" x2="730.0" y2="640.0" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3,3"/>
+<text x="76.0" y="644.0" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#64748b">0.000</text>
+<line x1="84.0" y1="583.8" x2="730.0" y2="583.8" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3,3"/>
+<text x="76.0" y="587.8" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#64748b">0.005</text>
+<line x1="84.0" y1="527.5" x2="730.0" y2="527.5" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3,3"/>
+<text x="76.0" y="531.5" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#64748b">0.010</text>
+<line x1="84.0" y1="471.2" x2="730.0" y2="471.2" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3,3"/>
+<text x="76.0" y="475.2" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#64748b">0.015</text>
+<line x1="84.0" y1="415.0" x2="730.0" y2="415.0" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3,3"/>
+<text x="76.0" y="419.0" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#64748b">0.020</text>
+<line x1="84.0" y1="415.0" x2="84.0" y2="640.0" stroke="#f1f5f9" stroke-width="1"/>
+<text x="84.0" y="656.0" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#64748b">0</text>
+<line x1="180.4" y1="415.0" x2="180.4" y2="640.0" stroke="#f1f5f9" stroke-width="1"/>
+<text x="180.4" y="656.0" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#64748b">10</text>
+<line x1="276.8" y1="415.0" x2="276.8" y2="640.0" stroke="#f1f5f9" stroke-width="1"/>
+<text x="276.8" y="656.0" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#64748b">20</text>
+<line x1="373.3" y1="415.0" x2="373.3" y2="640.0" stroke="#f1f5f9" stroke-width="1"/>
+<text x="373.3" y="656.0" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#64748b">30</text>
+<line x1="469.7" y1="415.0" x2="469.7" y2="640.0" stroke="#f1f5f9" stroke-width="1"/>
+<text x="469.7" y="656.0" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#64748b">40</text>
+<line x1="566.1" y1="415.0" x2="566.1" y2="640.0" stroke="#f1f5f9" stroke-width="1"/>
+<text x="566.1" y="656.0" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#64748b">50</text>
+<line x1="662.5" y1="415.0" x2="662.5" y2="640.0" stroke="#f1f5f9" stroke-width="1"/>
+<text x="662.5" y="656.0" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#64748b">60</text>
+<line x1="710.7" y1="415.0" x2="710.7" y2="640.0" stroke="#f1f5f9" stroke-width="1"/>
+<text x="710.7" y="656.0" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#64748b">65</text>
+<line x1="84.0" y1="640.0" x2="730.0" y2="640.0" stroke="#94a3b8" stroke-width="1.2"/>
+<line x1="84.0" y1="415.0" x2="84.0" y2="640.0" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="407.0" y="675.0" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#475569">GRPO Optimizer Step</text>
+<text x="42.0" y="527.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#475569" transform="rotate(-90 42.0 527.5)">Schulman KL</text>
+<rect x="109.7" y="638.3" width="6.4" height="1.7" rx="1.5" fill="#cbd5e1" opacity="0.45"/>
+<rect x="119.4" y="638.8" width="6.4" height="1.2" rx="1.5" fill="#cbd5e1" opacity="0.45"/>
+<rect x="129.0" y="635.8" width="6.4" height="4.2" rx="1.5" fill="#cbd5e1" opacity="0.45"/>
+<rect x="157.9" y="531.2" width="6.4" height="108.8" rx="1.5" fill="#8b5cf6" opacity="0.45"/>
+<rect x="167.6" y="572.3" width="6.4" height="67.7" rx="1.5" fill="#8b5cf6" opacity="0.45"/>
+<rect x="177.2" y="521.1" width="6.4" height="118.9" rx="1.5" fill="#8b5cf6" opacity="0.45"/>
+<rect x="186.9" y="598.1" width="6.4" height="41.9" rx="1.5" fill="#8b5cf6" opacity="0.45"/>
+<rect x="206.1" y="569.1" width="6.4" height="70.9" rx="1.5" fill="#8b5cf6" opacity="0.45"/>
+<rect x="235.1" y="586.3" width="6.4" height="53.7" rx="1.5" fill="#8b5cf6" opacity="0.45"/>
+<rect x="244.7" y="487.4" width="6.4" height="152.6" rx="1.5" fill="#8b5cf6" opacity="0.45"/>
+<rect x="283.3" y="568.0" width="6.4" height="72.0" rx="1.5" fill="#8b5cf6" opacity="0.45"/>
+<rect x="292.9" y="510.4" width="6.4" height="129.6" rx="1.5" fill="#8b5cf6" opacity="0.45"/>
+<rect x="302.6" y="569.7" width="6.4" height="70.3" rx="1.5" fill="#8b5cf6" opacity="0.45"/>
+<rect x="321.8" y="556.8" width="6.4" height="83.2" rx="1.5" fill="#8b5cf6" opacity="0.45"/>
+<rect x="341.1" y="570.5" width="6.4" height="69.5" rx="1.5" fill="#8b5cf6" opacity="0.45"/>
+<rect x="350.8" y="585.7" width="6.4" height="54.3" rx="1.5" fill="#8b5cf6" opacity="0.45"/>
+<rect x="360.4" y="636.9" width="6.4" height="3.1" rx="1.5" fill="#cbd5e1" opacity="0.45"/>
+<rect x="370.1" y="552.4" width="6.4" height="87.6" rx="1.5" fill="#8b5cf6" opacity="0.45"/>
+<rect x="379.7" y="562.4" width="6.4" height="77.6" rx="1.5" fill="#8b5cf6" opacity="0.45"/>
+<rect x="389.3" y="552.8" width="6.4" height="87.2" rx="1.5" fill="#8b5cf6" opacity="0.45"/>
+<rect x="399.0" y="639.0" width="6.4" height="1.0" rx="1.5" fill="#cbd5e1" opacity="0.45"/>
+<rect x="408.6" y="576.5" width="6.4" height="63.5" rx="1.5" fill="#8b5cf6" opacity="0.45"/>
+<rect x="418.3" y="571.3" width="6.4" height="68.7" rx="1.5" fill="#8b5cf6" opacity="0.45"/>
+<rect x="427.9" y="576.1" width="6.4" height="63.9" rx="1.5" fill="#8b5cf6" opacity="0.45"/>
+<rect x="437.5" y="568.0" width="6.4" height="72.0" rx="1.5" fill="#8b5cf6" opacity="0.45"/>
+<rect x="456.8" y="631.3" width="6.4" height="8.7" rx="1.5" fill="#cbd5e1" opacity="0.45"/>
+<rect x="485.8" y="591.0" width="6.4" height="49.0" rx="1.5" fill="#8b5cf6" opacity="0.45"/>
+<rect x="495.4" y="598.8" width="6.4" height="41.2" rx="1.5" fill="#8b5cf6" opacity="0.45"/>
+<rect x="543.6" y="638.4" width="6.4" height="1.6" rx="1.5" fill="#cbd5e1" opacity="0.45"/>
+<rect x="553.2" y="638.4" width="6.4" height="1.6" rx="1.5" fill="#cbd5e1" opacity="0.45"/>
+<rect x="562.9" y="516.4" width="6.4" height="123.6" rx="1.5" fill="#8b5cf6" opacity="0.45"/>
+<rect x="572.5" y="530.6" width="6.4" height="109.4" rx="1.5" fill="#8b5cf6" opacity="0.45"/>
+<rect x="582.2" y="567.0" width="6.4" height="73.0" rx="1.5" fill="#8b5cf6" opacity="0.45"/>
+<rect x="611.1" y="572.7" width="6.4" height="67.3" rx="1.5" fill="#8b5cf6" opacity="0.45"/>
+<rect x="630.4" y="585.1" width="6.4" height="54.9" rx="1.5" fill="#8b5cf6" opacity="0.45"/>
+<rect x="640.0" y="589.1" width="6.4" height="50.9" rx="1.5" fill="#8b5cf6" opacity="0.45"/>
+<rect x="649.7" y="595.7" width="6.4" height="44.3" rx="1.5" fill="#8b5cf6" opacity="0.45"/>
+<rect x="668.9" y="538.8" width="6.4" height="101.2" rx="1.5" fill="#8b5cf6" opacity="0.45"/>
+<rect x="678.6" y="489.4" width="6.4" height="150.6" rx="1.5" fill="#8b5cf6" opacity="0.45"/>
+<rect x="697.9" y="589.7" width="6.4" height="50.3" rx="1.5" fill="#8b5cf6" opacity="0.45"/>
+<polyline fill="none" stroke="#dc2626" stroke-width="2.4" points="93.6,640.0 103.3,640.0 112.9,635.7 122.6,636.1 132.2,608.0 141.9,640.0 151.5,640.0 161.1,618.4 170.8,639.5 180.4,614.0 190.1,629.1 199.7,640.0 209.3,638.9 219.0,637.6 228.6,637.8 238.3,588.8 247.9,487.9 257.6,639.7 267.2,639.5 276.8,639.5 286.5,624.2 296.1,581.7 305.8,617.8 315.4,639.8 325.0,584.4 334.7,635.3 344.3,590.2 354.0,585.3 363.6,547.0 373.3,578.2 382.9,451.5 392.5,604.2 402.2,595.9 411.8,615.5 421.5,601.9 431.1,632.7 440.7,581.0 450.4,626.7 460.0,575.3 469.7,635.6 479.3,639.5 489.0,528.6 498.6,606.9 508.2,639.2 517.9,640.0 527.5,634.6 537.2,640.0 546.8,627.0 556.4,617.5 566.1,464.4 575.7,615.1 585.4,575.0 595.0,640.0 604.7,639.5 614.3,591.5 623.9,639.9 633.6,619.0 643.2,627.1 652.9,625.6 662.5,640.0 672.1,622.8 681.8,619.5 691.4,638.1 701.1,538.4 710.7,638.0"/>
+<line x1="84.0" y1="610.8" x2="730.0" y2="610.8" stroke="#dc2626" stroke-width="1.3" stroke-dasharray="5,4"/>
+<rect x="529.0" y="441.4" width="195.0" height="19" rx="5" fill="#fef2f2" fill-opacity="0.94" stroke="#fecaca" stroke-width="1"/>
+<text x="626.5" y="454.4" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#b91c1c">Avg KL = 0.0026 | Max = 0.0168</text>
+<rect x="96" y="425" width="292" height="46" rx="6" fill="#f8fafc" stroke="#e2e8f0"/>
+<line x1="106" y1="441" x2="128" y2="441" stroke="#dc2626" stroke-width="2.4"/>
+<text x="136" y="445" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#334155">Per-Step Schulman KL (No Policy Collapse)</text>
+<rect x="110" y="454" width="14" height="10" rx="2" fill="#8b5cf6" opacity="0.55"/>
+<text x="136" y="463" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#334155">Active RL Step Grad Norm (32/65 steps)</text>
+</svg>

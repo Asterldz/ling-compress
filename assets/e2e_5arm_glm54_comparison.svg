@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="710" viewBox="0 0 780 710">
+<defs>
+  <linearGradient id="bgGrad" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#ffffff"/>
+    <stop offset="100%" stop-color="#f8fafc"/>
+  </linearGradient>
+</defs>
+<rect width="780" height="710" rx="12" fill="url(#bgGrad)" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="28" y="36" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18.5" font-weight="700" fill="#0f172a">End-to-End 5-Arm Benchmark on Flagship glm-5.4 (131 Samples, 0 Errors)</text>
+<text x="28" y="56" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" fill="#475569">Raw vs BM25 vs Ling-3.0-tiny Base vs Stage-1 BF16 SFT vs Stage-2 Recall-RLVR GRPO</text>
+<rect x="28" y="70" width="12" height="12" rx="3" fill="#94a3b8"/>
+<text x="45" y="80.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#334155">Raw Context</text>
+<rect x="140" y="70" width="12" height="12" rx="3" fill="#f59e0b"/>
+<text x="157" y="80.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#334155">BM25</text>
+<rect x="238" y="70" width="12" height="12" rx="3" fill="#ef4444"/>
+<text x="255" y="80.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#334155">Ling Base</text>
+<rect x="336" y="70" width="12" height="12" rx="3" fill="#3b82f6"/>
+<text x="353" y="80.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#334155">Stage-1 SFT</text>
+<rect x="458" y="70" width="12" height="12" rx="3" fill="#10b981"/>
+<text x="475" y="80.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#334155">SFT + GRPO (Ours)</text>
+<rect x="28.0" y="100.0" width="724.0" height="318.0" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="76.0" y="119.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#1e293b">Downstream Official Accuracy / QA F1 / Match Score (%)</text>
+<line x1="76" y1="368.0" x2="730" y2="368.0" stroke="#e2e8f0" stroke-dasharray="3,3"/>
+<text x="68" y="372.0" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#64748b">0%</text>
+<line x1="76" y1="323.6" x2="730" y2="323.6" stroke="#e2e8f0" stroke-dasharray="3,3"/>
+<text x="68" y="327.6" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#64748b">20%</text>
+<line x1="76" y1="279.1" x2="730" y2="279.1" stroke="#e2e8f0" stroke-dasharray="3,3"/>
+<text x="68" y="283.1" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#64748b">40%</text>
+<line x1="76" y1="234.7" x2="730" y2="234.7" stroke="#e2e8f0" stroke-dasharray="3,3"/>
+<text x="68" y="238.7" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#64748b">60%</text>
+<line x1="76" y1="190.2" x2="730" y2="190.2" stroke="#e2e8f0" stroke-dasharray="3,3"/>
+<text x="68" y="194.2" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#64748b">80%</text>
+<line x1="76" y1="145.8" x2="730" y2="145.8" stroke="#e2e8f0" stroke-dasharray="3,3"/>
+<text x="68" y="149.8" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#64748b">100%</text>
+<line x1="76" y1="368" x2="730" y2="368" stroke="#94a3b8" stroke-width="1.2"/>
+<rect x="88.4" y="145.8" width="18.0" height="222.2" rx="3" fill="#94a3b8"/>
+<rect x="110.4" y="219.8" width="18.0" height="148.2" rx="3" fill="#f59e0b"/>
+<rect x="132.4" y="207.5" width="18.0" height="160.5" rx="3" fill="#ef4444"/>
+<rect x="154.4" y="145.8" width="18.0" height="222.2" rx="3" fill="#3b82f6"/>
+<rect x="176.4" y="145.8" width="18.0" height="222.2" rx="3" fill="#10b981"/>
+<text x="185.4" y="140.8" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#047857">100.0</text>
+<text x="141.4" y="385.0" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#334155">Unseen OOD</text>
+<text x="141.4" y="399.0" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#334155">(36)</text>
+<rect x="219.2" y="192.1" width="18.0" height="175.9" rx="3" fill="#94a3b8"/>
+<rect x="241.2" y="265.9" width="18.0" height="102.1" rx="3" fill="#f59e0b"/>
+<rect x="263.2" y="297.3" width="18.0" height="70.7" rx="3" fill="#ef4444"/>
+<rect x="285.2" y="336.2" width="18.0" height="31.8" rx="3" fill="#3b82f6"/>
+<rect x="307.2" y="251.0" width="18.0" height="117.0" rx="3" fill="#10b981"/>
+<text x="316.2" y="246.0" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#047857">52.7</text>
+<text x="272.2" y="385.0" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#334155">2WikiMQA</text>
+<text x="272.2" y="399.0" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#334155">(20)</text>
+<rect x="350.0" y="203.4" width="18.0" height="164.6" rx="3" fill="#94a3b8"/>
+<rect x="372.0" y="232.2" width="18.0" height="135.8" rx="3" fill="#f59e0b"/>
+<rect x="394.0" y="265.5" width="18.0" height="102.5" rx="3" fill="#ef4444"/>
+<rect x="416.0" y="244.8" width="18.0" height="123.2" rx="3" fill="#3b82f6"/>
+<rect x="438.0" y="221.7" width="18.0" height="146.3" rx="3" fill="#10b981"/>
+<text x="447.0" y="216.7" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#047857">65.8</text>
+<text x="403.0" y="385.0" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#334155">HotpotQA</text>
+<text x="403.0" y="399.0" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#334155">(20)</text>
+<rect x="480.8" y="211.1" width="18.0" height="156.9" rx="3" fill="#94a3b8"/>
+<rect x="502.8" y="253.6" width="18.0" height="114.4" rx="3" fill="#f59e0b"/>
+<rect x="524.8" y="298.2" width="18.0" height="69.8" rx="3" fill="#ef4444"/>
+<rect x="546.8" y="292.4" width="18.0" height="75.6" rx="3" fill="#3b82f6"/>
+<rect x="568.8" y="253.4" width="18.0" height="114.6" rx="3" fill="#10b981"/>
+<text x="577.8" y="248.4" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#047857">51.5</text>
+<text x="533.8" y="385.0" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#334155">LongBench</text>
+<text x="533.8" y="399.0" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#334155">All (55)</text>
+<rect x="611.6" y="148.6" width="18.0" height="219.4" rx="3" fill="#94a3b8"/>
+<rect x="633.6" y="222.2" width="18.0" height="145.8" rx="3" fill="#f59e0b"/>
+<rect x="655.6" y="201.3" width="18.0" height="166.7" rx="3" fill="#ef4444"/>
+<rect x="677.6" y="186.0" width="18.0" height="182.0" rx="3" fill="#3b82f6"/>
+<rect x="699.6" y="187.4" width="18.0" height="180.6" rx="3" fill="#10b981"/>
+<text x="708.6" y="182.4" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#047857">81.2</text>
+<text x="664.6" y="385.0" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#334155">RULER v2</text>
+<text x="664.6" y="399.0" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#334155">(40)</text>
+<rect x="28.0" y="432.0" width="724.0" height="270.0" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="48.0" y="451.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#1e293b">Total Real API Prompt Tokens Across All 131 Samples (Lower = Cheaper &amp; Faster)</text>
+<text x="181.0" y="487.0" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#1e293b">Raw Context</text>
+<rect x="191.0" y="474.0" width="544.0" height="20" rx="5" fill="#f1f5f9"/>
+<rect x="191.0" y="474.0" width="544.0" height="20" rx="5" fill="#94a3b8"/>
+<text x="201.0" y="488.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#ffffff">802,548 tokens  |  1.00x (Baseline)</text>
+<text x="181.0" y="525.0" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#1e293b">Ling Base</text>
+<rect x="191.0" y="512.0" width="544.0" height="20" rx="5" fill="#f1f5f9"/>
+<rect x="191.0" y="512.0" width="116.5" height="20" rx="5" fill="#ef4444"/>
+<text x="315.5" y="526.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#1e293b">171,933 tokens  |  4.67x (-78.6% saved)</text>
+<text x="181.0" y="563.0" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#1e293b">BM25</text>
+<rect x="191.0" y="550.0" width="544.0" height="20" rx="5" fill="#f1f5f9"/>
+<rect x="191.0" y="550.0" width="97.1" height="20" rx="5" fill="#f59e0b"/>
+<text x="296.1" y="564.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#1e293b">143,320 tokens  |  5.60x (-82.1% saved)</text>
+<text x="181.0" y="601.0" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#1e293b">Stage-1 SFT</text>
+<rect x="191.0" y="588.0" width="544.0" height="20" rx="5" fill="#f1f5f9"/>
+<rect x="191.0" y="588.0" width="51.4" height="20" rx="5" fill="#3b82f6"/>
+<text x="250.4" y="602.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#1e293b">75,798 tokens  |  10.59x (-90.6% saved)</text>
+<text x="181.0" y="639.0" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#1e293b">SFT + GRPO (Ours)</text>
+<rect x="191.0" y="626.0" width="544.0" height="20" rx="5" fill="#f1f5f9"/>
+<rect x="191.0" y="626.0" width="50.7" height="20" rx="5" fill="#10b981"/>
+<text x="249.7" y="640.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#1e293b">74,797 tokens  |  10.73x (-90.7% saved, 0.0% Fallback)</text>
+<text x="48.0" y="690.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#047857">Takeaways: GRPO +17.5% LongBench over SFT (+38.3% 2WikiMQA), 100% Unseen OOD (0% Halluc), -42% P95 latency.</text>
+</svg>

@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.ruff_cache/
+
+# Models, checkpoints & large datasets
+.tools/
+models/
+outputs/
+checkpoints/
+data/raw/
+data/processed/
+*.gguf
+*.safetensors
+*.bin
+*.pt
+
+# Logs & misc
+logs/
+wandb/
+.DS_Store
+.env
+HANDOFF.md
